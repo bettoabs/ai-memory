@@ -3,6 +3,7 @@
 ## ACTIVE RULES - CHECK FIRST
 - [Ask before creating outside the project](feedback_ask_before_outside_project.md) - new folders/repos outside the game folder need a yes
 - [No unasked changes](feedback_no_unasked_changes.md) - change only what was asked/agreed; e.g. camera needs a yes
+- [Full paths](feedback_full_paths.md) - always give full paths (Assets/_Project/... or C:\...), never shortened ones
 
 ## FEEDBACK
 - [Unity headless OK](feedback_unity_headless_ok.md) - may run Unity -batchmode to import/test; Unity makes the .meta files
