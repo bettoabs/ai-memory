@@ -9,6 +9,7 @@
 - [Choices as buttons](feedback_choices_as_buttons.md) - offer options via clickable buttons (AskUserQuestion), not typed replies
 - [Unity headless OK](feedback_unity_headless_ok.md) - may run Unity -batchmode to import/test; Unity makes the .meta files
 - [Build module fixed](feedback_build_module_fixed.md) - no Windows Build Support checks in plans; fixed by reinstall
+- [Ask, don't assume design](feedback_ask_dont_assume_design.md) - ask about gaps in a design answer; never write my own guess into the design doc
 
 ## PROJECTS
 - [ClaudeTest (Unity)](project_claudetest.md) - first Unity project; its memory is in GameDevMemory/
