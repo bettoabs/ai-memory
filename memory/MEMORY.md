@@ -12,6 +12,7 @@
 ## PROJECTS
 - [ClaudeTest (Unity)](project_claudetest.md) - first Unity project; its memory is in GameDevMemory/
 - [Ants (Unity)](project_ants.md) - game 2, Mravenci remake in C:\Unity Porjects\Castle Duel; GitHub bettoabs/castle-duel; memory in GameDevMemory/
+- [Dice Mace (Unity)](project_dice_mace.md) - game 3, deck-builder in C:\Unity Porjects\Dice Mage; memory in GameDevMemory/
 
 ## REFERENCE
 - [Lesson library](reference_lesson_library.md) - reusable gamedev lessons repo at %USERPROFILE%\gamedev-lessons
