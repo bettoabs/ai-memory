@@ -8,11 +8,12 @@
 ## FEEDBACK
 - [Choices as buttons](feedback_choices_as_buttons.md) - offer options via clickable buttons (AskUserQuestion), not typed replies
 - [Unity headless OK](feedback_unity_headless_ok.md) - may run Unity -batchmode to import/test; Unity makes the .meta files
+- [Build module fixed](feedback_build_module_fixed.md) - no Windows Build Support checks in plans; fixed by reinstall
 
 ## PROJECTS
 - [ClaudeTest (Unity)](project_claudetest.md) - first Unity project; its memory is in GameDevMemory/
 - [Ants (Unity)](project_ants.md) - game 2, Mravenci remake in C:\Unity Porjects\Castle Duel; GitHub bettoabs/castle-duel; memory in GameDevMemory/
-- [Dice Mace (Unity)](project_dice_mace.md) - game 3, deck-builder in C:\Unity Porjects\Dice Mage; memory in GameDevMemory/
+- [Dice Mage (Unity)](project_dice_mage.md) - game 3, deck-builder in C:\Unity Porjects\Dice Mage; memory in GameDevMemory/
 
 ## REFERENCE
 - [Lesson library](reference_lesson_library.md) - reusable gamedev lessons repo at %USERPROFILE%\gamedev-lessons
