@@ -6,6 +6,7 @@
 - [Full paths](feedback_full_paths.md) - always give full paths (Assets/_Project/... or C:\...), never shortened ones
 
 ## FEEDBACK
+- [Choices as buttons](feedback_choices_as_buttons.md) - offer options via clickable buttons (AskUserQuestion), not typed replies
 - [Unity headless OK](feedback_unity_headless_ok.md) - may run Unity -batchmode to import/test; Unity makes the .meta files
 
 ## PROJECTS
