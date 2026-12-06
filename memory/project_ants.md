@@ -5,6 +5,7 @@ type: project
 ---
 
 Game 2 lives in `C:\Unity Porjects\Castle Duel` (folder name differs from the game name "Ants").
+GitHub: https://github.com/bettoabs/castle-duel (remote `origin`, branch `main`, connected 2026-12-05).
 Rules/plan: `GAME_DESIGN.md`. State, decisions and lessons: that repo's `GameDevMemory/`, not here.
 Started 2026-12-05. Work one milestone at a time and wait for the user between milestones.
 
