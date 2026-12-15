@@ -1,9 +1,9 @@
 # MEMORY — index (one line per memory; content lives in the linked files)
 
 ## ACTIVE RULES - CHECK FIRST
+- **[Tests only after big changes](feedback_no_tests_for_content_tweaks.md) - full suite after big changes or a pile of small ones, not each change (said 2x)**
 - [Ask before creating outside the project](feedback_ask_before_outside_project.md) - new folders/repos outside the game folder need a yes
 - [No unasked changes](feedback_no_unasked_changes.md) - change only what was asked/agreed; e.g. camera needs a yes
-- [No tests for content tweaks](feedback_no_tests_for_content_tweaks.md) - renames/text/asset numbers: skip the test run; code changes still tested
 - [Balance tests only when asked](feedback_balance_tests_only_when_asked.md) - no balance reports/simulations unasked; ask first if needed
 - [Full paths](feedback_full_paths.md) - always give full paths (Assets/_Project/... or C:\...), never shortened ones
 
