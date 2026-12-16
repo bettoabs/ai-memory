@@ -6,6 +6,7 @@
 - [No unasked changes](feedback_no_unasked_changes.md) - change only what was asked/agreed; e.g. camera needs a yes
 - [Balance tests only when asked](feedback_balance_tests_only_when_asked.md) - no balance reports/simulations unasked; ask first if needed
 - [Full paths](feedback_full_paths.md) - always give full paths (Assets/_Project/... or C:\...), never shortened ones
+- **[UI never shifts](feedback_ui_never_shifts.md) - selecting/deselecting must not move other UI; reserve fixed space**
 
 ## FEEDBACK
 - [Choices as buttons](feedback_choices_as_buttons.md) - offer options via clickable buttons (AskUserQuestion), not typed replies
